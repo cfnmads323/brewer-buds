@@ -2,8 +2,8 @@ import { useRef, useState } from "react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import html2canvas from "html2canvas";
 import CupPreview from "../components/CupPreview";
-import { getReceiptLines } from "src/utils/drink";
-import { addDrink } from "src/utils/gallery";
+import { getReceiptLines } from "../state/utils/drink";
+import { addDrink } from "../state/utils/gallery";
 import "./Results.css";
 
 export default function Results() {
