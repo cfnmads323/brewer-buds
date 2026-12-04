@@ -1,4 +1,4 @@
-import { getLayers } from "../utils/drink";
+import { getLayers } from "state/utils/drink";
 import "../CupPreview.css";
 
 // Draws the stacked layers in the drink: used by builder, results and gallery
