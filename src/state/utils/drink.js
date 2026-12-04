@@ -11,7 +11,7 @@ export function getLayers(drink) {
 
     return [
         cup && { key: "cup-back", kind: "cup", src: cup.back, color: cup.color },
-        base && { key: "base", kind: "base", src: base, color: base.color },
+        base && { key: "base", kind: "base", src: base.img, color: base.color },
         base && milk && milk.id !== "none" && {
             key: "milk", kind: "milk", src: milk.img, color: milk.color,
         },
