@@ -1,4 +1,4 @@
-import { cups, bases, milks, syrups, toppings } from "../data/options";
+import { cups, bases, milks, syrups, toppings } from "../../data/options";
 
 const find = (list, id) => list.find((o) => o.id === id);
 
