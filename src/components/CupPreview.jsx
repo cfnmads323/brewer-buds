@@ -1,5 +1,5 @@
 import { getLayers } from "../state/utils/drink";
-import "src/components/CupPreview.css";
+import "../components/CupPreview.css";
 
 // Draws the stacked layers in the drink: used by builder, results and gallery
 export default function CupPreview({ drink }) {
