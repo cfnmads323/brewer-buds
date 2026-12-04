@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { cups, bases, milks, syrups, toppings } from "../data/options";
-import { getLayers } from "src/utils/drink";
+import { getLayers } from "../state/utils/drink";
 import CupPreview from "./CupPreview";
 import "./BuilderCard.css";
 
