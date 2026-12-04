@@ -118,11 +118,16 @@
     background-color: var(--thumb-selected);
     border-color: var(--line);
 }
-.thumb img, .swatch {
+.thumb img {
+    width: 64px; 
+    height: 64px; 
+    image-rendering: pixelated;
+}
+
+.swatch {
     width: 40px;
     height: 40px;
     border-radius: 10px;
-    object-fit: contain;
 }
 .swatch {
     border: 2px solid var(--stage-line);

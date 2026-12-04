@@ -53,11 +53,7 @@ export default function BuilderCard({ drink, dispatch, onBrew }) {
       </header>
 
       <div className="builder-card__preview">
-        {isEmpty && (
-          <div className="slot">
-            Choose a cup to start! Are we staying or taking to-go?
-          </div>
-        )}
+        {isEmpty && <div className="slot">Choose a cup to start!</div>}
         <CupPreview drink={drink} />
       </div>
 
@@ -70,7 +66,7 @@ export default function BuilderCard({ drink, dispatch, onBrew }) {
           <button
             key={t.id}
             role="tab"
-            id={` tab-${t.id}`}
+            id={`tab-${t.id}`}
             aria-selected={t.id === tabId}
             aria-controls="options-panel"
             className="tab"
@@ -106,8 +102,8 @@ export default function BuilderCard({ drink, dispatch, onBrew }) {
                 aria-pressed={selected}
                 onClick={() => dispatch({ type: ACTIONS[tabId], id: o.id })}
               >
-                {o.img ? (
-                  <img src={o.img} alt="" />
+                {o.thumb || o.img ? (
+                  <img src={o.thumb || o.img} alt="" />
                 ) : (
                   <span className="swatch" style={{ background: o.color }} />
                 )}
@@ -123,7 +119,7 @@ export default function BuilderCard({ drink, dispatch, onBrew }) {
           disabled={page >= pageCount - 1}
           onClick={() => setPage(page + 1)}
         >
-          ‹
+          ›
         </button>
       </div>
 
@@ -137,7 +133,7 @@ export default function BuilderCard({ drink, dispatch, onBrew }) {
           onClick={onBrew}
           aria-describedby={canBrew ? undefined : "brew-hint"}
         >
-          Brew!
+          ✓ Brew!
         </button>
       </footer>
       {!canBrew && (

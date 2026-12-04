@@ -1,19 +1,41 @@
 .cup-preview { position: relative; width: 100%; aspect-ratio: 1 / 1; }
 
+/* Pixel Art */
+.layer-img { image-rendering: pixelated; }
+/* Each extra syrup sits one band (4 of 64 grid pixels) higher than the last */
+.layer-img--syrup { transform: translateY(calc(var(--i) * -6.25%)); }
+
 .layer { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 
+/* Placeholder shapes, shown until a layer has an `img` */
 .layer--cup {
-
+  inset: 22% 28% 10%;
+  width: auto; height: auto;
+  border: 4px solid var(--c);
+  border-radius: 6% 6% 18% 18%;
+  background: rgb(255 255 255 / 0.35);
 }
 .layer--base {
-
+  inset: 36% 31% 12%;
+  width: auto; height: auto;
+  background: var(--c);
+  border-radius: 0 0 16% 16%;
 }
-.layer-milk {
-
+.layer--milk {
+  inset: 36% 31% 48%;
+  width: auto; height: auto;
+  background: var(--c);
+  opacity: 0.9;
 }
 .layer--syrup {
-
+  inset: auto 31% calc(14% + var(--i) * 7%);
+  width: auto; height: 5%;
+  background: var(--c);
 }
-.layer--toppings {
-
+.layer--topping {
+  inset: 14% 28% auto;
+  width: auto; height: 26%;
+  background: var(--c);
+  border: 2px solid var(--stage-line, #a2663c);
+  border-radius: 50% 50% 18% 18%;
 }
