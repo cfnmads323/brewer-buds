@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import CupPreview from "../components/CupPreview";
-import { getReceiptLines } from "src/utils/drink";
-import { loadGallery, removeDrink } from "src/utils/gallery";
+import { getReceiptLines } from "../utils/drink";
+import { loadGallery, removeDrink } from "../utils/gallery";
 import "./Gallery.css";
 
 export default function Gallery() {
