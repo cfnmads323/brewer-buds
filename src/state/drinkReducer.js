@@ -21,7 +21,7 @@ export function drinkReducer(state, action) {
                  ? state.syrups.filter((s) => s !== action.id)
                  : [...state.syrups, action.id],
             };
-        case "SET_TOPPINGS":
+        case "SET_TOPPING":
             // Checking the selected topping again removes it
             return {...state, topping: state.topping === action.id ? null: action.id };
         case "RESET":
