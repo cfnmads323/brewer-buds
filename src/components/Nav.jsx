@@ -8,7 +8,7 @@ export default function Nav() {
       <span className="nav__brand">Brewer Buds</span>
       <div className="actions">
         <nav aria-label="Main">
-          <NavLink to="/">Build</NavLink>
+          <NavLink to="/" end>Build</NavLink>
           <NavLink to="/gallery">Gallery</NavLink>
         </nav>
         <ThemeToggle />
