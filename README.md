@@ -8,12 +8,12 @@
 
 ## Core Features
 
-1. Cup Selector
-2. Drink Base and Milk Selector
-3. Syrup and Topping Customization
-4. Live Cup Preview
-5. “Brew!” Complete Button, Final Image, and Receipt
-6. Drink Name and Gallery Display
+1. Tabbed Drink Builder (cup, base, milk, syrup, topping)
+2. Live Pixel-Art Cup Preview
+3. “Brew!” Button for Final Drink and Receipt
+4. Drink Naming, Image Download, and Gallery
+5. Light and Dark Theme
+6. Multi-Page Navigation
 
 # React + Vite
 
